@@ -1,7 +1,16 @@
+import { useState } from 'react'
 import './App.css'
+import Lifecycle from './components/Lifecycle'
 
 function App() {
-  return <></>
+  const [show, setShow] = useState(true)
+
+  return (
+    <>
+      <button onClick={() => setShow(!show)}>Toggle</button>
+      {show && <Lifecycle />}
+    </>
+  )
 }
 
 export default App
